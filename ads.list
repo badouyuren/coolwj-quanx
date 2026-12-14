@@ -50,7 +50,7 @@ domain-suffix, qiezibenpao.com, reject
 #domain-suffix, ippzone.com, reject
 domain-suffix, 1rtb.com, reject
 
-
+domain-suffix, adwork.net, reject
 domain-suffix, adwangmai.com, reject
 domain-suffix, a1.alibabausercontent.com, reject
 domain-suffix, lingjuad.com, reject
