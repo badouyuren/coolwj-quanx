@@ -65,9 +65,9 @@ domain-suffix, ruofeisinian.com, reject
 domain-suffix, tqxusw.com, reject
 domain-suffix, yijuntour.com, reject
 domain-suffix, inkuai.com, reject
-domain-suffix, kwaizt.com, reject
+#domain-suffix, kwaizt.com, reject
+#domain-suffix, kuaishouzt.com, reject
 domain-suffix, adukwai.com, reject
-domain-suffix, kuaishouzt.com, reject
 domain-suffix, voiceads.cn, reject
 domain-suffix, app-analytics-services.com, reject
 domain-suffix, yuelanxinghe.com, reject
